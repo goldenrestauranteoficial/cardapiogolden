@@ -6,8 +6,8 @@
   3. Edite os produtos e preços na lista abaixo.
 */
 const CONFIG = {
-  whatsapp: "5581998800628",
-  phoneDisplay: "Nosso telefone para contato: (81) 998800628 Atendemos ligações e Whatsapp",
+  whatsapp: "5581996599118",
+  phoneDisplay: "Nosso telefone para contato: (81) 996599118 Atendemos ligações e Whatsapp",
   address: "Av. Bernardo Vieira de Melo, 1204 - Piedade, Jaboatão dos Guararapes.",
   hours: "Abrimos de terça ao domingo das 08h às 22h30",
   // VALOR ILUSTRATIVO: confirme com o restaurante antes de publicar.
